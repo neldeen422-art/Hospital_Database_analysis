@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Hospital Analysis",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/analysis.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--input",
+        "data/hospital_records.csv",
+        "--out",
+        "reports/",
+        "--sample",
+        "0.05"
+      ]
+    }
+  ]
+}
